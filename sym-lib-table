@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "MCU_Module_LattePanda") (type "KiCad") (uri "C:/Users/knigh/Downloads/kicad/project/Latte Panda Mu Project/Libraries/MCU_Module_LattePanda.kicad_sym") (options "") (descr ""))
+	(lib (name "A_HDJ_Library") (type "KiCad") (uri "C:/Users/knigh/Downloads/kicad/project/Latte Panda Mu Project/Libraries/A_HDJ_Library.kicad_sym") (options "") (descr ""))
+)
